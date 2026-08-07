@@ -1,0 +1,39 @@
+//MIRASOL JOHN CHRISTOPHER BSIT-3B
+import java.util.Scanner;
+
+public class Activity1 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        
+        int num1, num2;
+        int sum, difference, product;
+        double quotient;
+        
+        System.out.print("Enter First Numer: ");
+        num1 = sc.nextInt();
+        
+         System.out.print("Enter Second Numer: ");
+        num2 = sc.nextInt();
+        
+        // Arithmetic Process
+        sum = num1 + num2;
+        difference = num1 - num2;
+        product = num1 * num2;
+        
+        System.out.println("\nResults:");
+        System.out.println("Sum = " + sum);
+        System.out.println("Difference = " + difference);
+        System.out.println("Product = " + product);
+        
+        //if else Condition 
+        if (num1 > num2){
+            System.out.println("The first number is greater,"); 
+        } else if (num2 > num1){
+            System.out.println("The second number is greater,");
+        }else {
+            System.out.println("Both numbers are equal");
+        }
+        
+        sc.close();
+    }
+}
